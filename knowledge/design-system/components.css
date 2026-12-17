@@ -1,0 +1,29 @@
+/* Requires tokens.css. No literal colors here. */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: var(--text-md)/1.5 var(--font); }
+h1 { font-size: var(--text-xl); margin: 0 0 var(--space-4); }
+h2 { font-size: var(--text-lg); margin: 0 0 var(--space-2); }
+
+.page { max-width: 45rem; margin: 0 auto; padding: var(--space-4); display: grid; gap: var(--space-4); }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-4); }
+.muted { color: var(--ink-muted); font-size: var(--text-sm); }
+.row { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+
+.btn { min-height: var(--target); padding: 0 var(--space-4); border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; }
+.btn-primary { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+.btn-danger { color: var(--danger); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.field { display: grid; gap: var(--space-1); margin-bottom: var(--space-3); }
+.input { min-height: var(--target); width: 100%; padding: var(--space-2) var(--space-3); border: 1px solid var(--border);
+  border-radius: var(--radius); background: var(--bg); color: var(--ink); font: inherit; }
+
+.list { list-style: none; margin: 0; padding: 0; }
+.list > li { padding: var(--space-3) 0; border-bottom: 1px solid var(--border); }
+.list > li:last-child { border-bottom: 0; }
+
+.msg-error { color: var(--danger); }
+.msg-success { color: var(--success); }
+
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
