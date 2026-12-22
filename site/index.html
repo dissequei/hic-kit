@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HIC kit: one person decides, a team of AI agents prepares, executes and reviews the whole cycle of a product.">
+  <title>HIC kit: one person decides, the agents execute</title>
+  <link rel="stylesheet" href="../knowledge/design-system/tokens.css">
+  <link rel="stylesheet" href="../knowledge/design-system/components.css">
+  <style>
+    .hero { padding: var(--space-6) 0; }
+    .hero p { font-size: var(--text-lg); color: var(--ink-muted); margin: 0 0 var(--space-4); }
+    a.btn { display: inline-flex; align-items: center; text-decoration: none; }
+    a { color: var(--primary); }
+    .card p { margin: 0; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="muted">Hello, world. This is the HIC kit.</p>
+      <h1>One person decides. A team of AI agents executes.</h1>
+      <p>An environment for people who run an entire product alone, from discovery to release (HIC: High-Impact Individual Contributor).</p>
+      <div class="row">
+        <a class="btn btn-primary" href="https://github.com/dissequei/hic-kit">View on GitHub</a>
+        <a class="btn" href="#start">Get started</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>What it is</h2>
+      <p>Markdown files, a basic CSS and one script. Works with any AI assistant that can read the files in the folder.</p>
+    </section>
+
+    <section class="card">
+      <h2>What is inside</h2>
+      <ul class="list">
+        <li><strong>11 specialists</strong> <div class="muted">Product, brand, UX, architecture, front end, back end, data, DevOps, security, QA and documentation.</div></li>
+        <li><strong>Ready-made workflows</strong> <div class="muted">New project, validate, threat model, security audit, release and more.</div></li>
+        <li><strong>Shared knowledge</strong> <div class="muted">Preferences, stack, design system, AI guardrails and decisions.</div></li>
+        <li><strong>Templates</strong> <div class="muted">PRD, design, ADR, threat model, runbook, brand and BOARD.</div></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Core ideas</h2>
+      <ul class="list">
+        <li>The person decides what matters.</li>
+        <li>Agents hand work over through documents, not memory.</li>
+        <li>Security is a gate: real data only after an approved review.</li>
+        <li>Short documents, small slices, recorded decisions.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="start">
+      <h2>Get started</h2>
+      <ol>
+        <li>Clone the repository.</li>
+        <li>Fill in <code>knowledge/preferences.md</code>.</li>
+        <li>If your tool needs an adapter, run <code>python scripts/sync.py</code> with <code>claude</code>, <code>copilot</code> or <code>gemini</code>.</li>
+        <li>Ask: “Follow workflows/new-project.md to create project X”.</li>
+      </ol>
+    </section>
+
+    <footer class="muted">Open source, MIT license.</footer>
+  </main>
+</body>
+</html>

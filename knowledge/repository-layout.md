@@ -7,6 +7,9 @@ Before creating a file, find its place here. If there is none, update this guide
 2. Plain text becomes a prefixed file; a topic with attachments becomes a folder with a `README.md`.
 3. `docs/` is documentation and is never served by the app.
 
+## Kit root
+`site/` holds the landing page of the HIC kit itself (HTML using the CSS in `knowledge/design-system/`).
+
 ## Project
 ```
 projects/<name>/

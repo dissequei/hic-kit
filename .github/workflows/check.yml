@@ -1,0 +1,16 @@
+name: check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: No generated adapters committed
+        run: test -z "$(git ls-files .claude .gemini .github/agents .github/prompts)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Adapters build
+        run: python scripts/sync.py all
